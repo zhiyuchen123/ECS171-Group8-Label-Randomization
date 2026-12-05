@@ -1,0 +1,33 @@
+ECS 171 Group 8: Memorization vs. Generalization under Training-Label Randomization
+Copyright 2026 Tianying Chen, Linjie Yang, and Elsey Chen
+
+This product includes software developed by the authors listed above as part
+of ECS 171 (Machine Learning), University of California, Davis. The original
+source code in this repository (ECS171_Group8_Project.ipynb, app.py, and
+tests/) is licensed under the Apache License, Version 2.0 (see LICENSE).
+The Apache License applies only to material the authors have the right to
+license; it does not extend to the third-party material listed below.
+
+-------------------------------------------------------------------------------
+Third-party data
+-------------------------------------------------------------------------------
+
+Dry Bean Dataset
+   Source: UCI Machine Learning Repository, dataset 602
+           https://archive.ics.uci.edu/dataset/602/dry+bean+dataset
+   Citation: Dry Bean [Dataset]. (2020). UCI Machine Learning Repository.
+             https://doi.org/10.24432/C50S4B
+   Original study: M. Koklu and I. A. Ozkan, "Multiclass classification of dry
+             beans using computer vision and machine learning techniques,"
+             Computers and Electronics in Agriculture, vol. 174, 105507, 2020.
+   License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+            https://creativecommons.org/licenses/by/4.0/
+
+   The raw dataset is not stored in this repository; the notebook downloads it
+   from UCI at run time. The result tables (*.csv), figures (*.png), and the
+   trained model (best_model.joblib, best_model_metadata.json) are derived
+   from the dataset and are shared under the same CC BY 4.0 terms with the
+   attribution above.
+
+Python dependencies listed in requirements.txt are not distributed with this
+repository; each is governed by its own license.

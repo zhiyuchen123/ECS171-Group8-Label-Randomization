@@ -2,6 +2,9 @@
 
 **ECS 171 – Machine Learning · UC Davis · Group 8** — Tianying Chen, Linjie Yang, Elsey Chen
 
+[![License: Apache-2.0](https://img.shields.io/badge/code-Apache--2.0-blue.svg)](LICENSE)
+[![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+
 **[Live demo](https://ecs171-group8-label-randomization-8es2wglcaqgwgqjgvjuxbj.streamlit.app/)** · **[Notebook](ECS171_Group8_Project.ipynb)** · **[Tests](tests/)**
 
 Zhang et al. (ICLR 2017), [*Understanding Deep Learning Requires Rethinking Generalization*](https://arxiv.org/abs/1611.03530), showed that deep networks can fit completely random labels, so a model's training fit alone says little about how well it generalizes. We ask the same question on tabular data. On the [UCI Dry Bean dataset](https://archive.ics.uci.edu/dataset/602/dry+bean+dataset), we randomize an increasing share of the training labels and compare how three classifiers fit the labels they were given and how they score on clean labels they have never seen:
@@ -171,9 +174,14 @@ Open the local URL printed in the terminal. The app uses the saved model and res
 | Linjie Yang | Model implementation, hyperparameter tuning, experimental development, and web application development |
 | Elsey Chen | Model evaluation, visualization, model comparison, result interpretation, GitHub repository management|
 
-## Data and Attribution
+## License
 
-The Dry Bean dataset is published by the UCI Machine Learning Repository under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The notebook downloads it from UCI at run time; this repository does not redistribute the raw data. If you use the dataset, cite UCI and Koklu & Ozkan (2020) below.
+| Material | License |
+|---|---|
+| Source code: `ECS171_Group8_Project.ipynb`, `app.py`, `tests/` | [Apache License 2.0](LICENSE) |
+| Result tables (`*.csv`), figures (`*.png`), and the trained model (`best_model.joblib`, `best_model_metadata.json`), all derived from the Dry Bean dataset | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), with attribution to the UCI Machine Learning Repository and Koklu & Ozkan (2020) |
+
+The Dry Bean dataset itself is published by UCI under CC BY 4.0. The notebook downloads it at run time, and this repository does not store a copy. The Apache License covers only the code the authors wrote. See [NOTICE](NOTICE) for full attribution.
 
 ## References
 
